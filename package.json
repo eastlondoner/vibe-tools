@@ -99,5 +99,8 @@
       "playwright": "1.54.1"
     }
   },
-  "packageManager": "pnpm@10.13.1"
+  "packageManager": "pnpm@10.13.1",
+  "optionalDependencies": {
+    "longmemory": "2.1.6"
+  }
 }
